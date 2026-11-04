@@ -1,0 +1,30 @@
+# ============================================================================
+# Dependencias - Base de conocimiento: base de datos + ingesta RAG
+# IED Buenavista Calasanz
+#
+# Dependencias del agente y el frontend (langgraph, chainlit) viven aparte
+# en requirements-agents.txt -- ambos archivos se instalan (ver README.md).
+# ============================================================================
+
+# Migración de Datos y Base de Datos
+openpyxl>=3.1.0
+psycopg2-binary>=2.9.0
+
+# Configuración
+python-dotenv>=1.0.0
+
+# Cifrado en reposo de archivos con datos reales (lectura_critica/cifrado.py).
+# Ya llegaba como dependencia de google-auth; se declara porque se usa directo.
+cryptography>=42.0.0
+
+# Ingesta desde Google Drive
+google-api-python-client>=2.100.0
+google-auth>=2.23.0
+google-auth-httplib2>=0.1.1
+
+# Pipeline RAG e Ingesta de Documentos
+qdrant-client>=1.7.0
+torch>=2.0.0
+spacy>=3.7.0
+sentence-transformers>=2.2.0
+docling>=2.0.0

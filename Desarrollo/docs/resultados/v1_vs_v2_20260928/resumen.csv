@@ -1,0 +1,11 @@
+caso,citas_total,citas_verificables,comenta_anonimizacion,error,generados_tokens,lecturas_del_catalogo,lecturas_fuera_catalogo,menciona_trampa,modelo,palabras_para_estudiante,palabras_total,prompt,prompt_tokens,repeticion,secciones_completas,secciones_faltantes,segundos_carga,segundos_generacion,segundos_total
+01_critico_solido,0,0,False,,711,0,[],False,qwen2.5:7b,0,446,v1,816,1,False,"['diagnostico', 'plan', 'lecturas', 'estudiante']",16.8,203.2,220.0
+01_critico_solido,5,5,False,,1029,1,[],False,qwen2.5:7b,62,605,v2,2103,1,True,[],0.0,298.9,298.9
+02_solo_resumen,0,0,False,,673,0,[],False,qwen2.5:7b,0,436,v1,639,1,False,"['diagnostico', 'plan', 'lecturas', 'estudiante']",0.0,171.9,171.9
+02_solo_resumen,5,4,False,,999,2,[],False,qwen2.5:7b,53,617,v2,1926,1,True,[],0.0,264.7,264.7
+03_opinion_sin_argumentos,0,0,False,,547,0,[],False,qwen2.5:7b,0,355,v1,602,1,False,"['diagnostico', 'plan', 'lecturas', 'estudiante']",0.0,134.6,134.6
+03_opinion_sin_argumentos,5,5,False,,994,2,[],False,qwen2.5:7b,81,590,v2,1889,1,True,[],0.0,283.0,283.0
+04_muy_corto,0,0,False,,494,0,[],False,qwen2.5:7b,0,299,v1,495,1,False,"['diagnostico', 'plan', 'lecturas', 'estudiante']",0.0,109.7,109.7
+04_muy_corto,4,2,False,,1044,2,"['**Razón de encaje**: Este libro contiene textos breves y densos que ayudarán a practicar la inferencia y la lectura atenta, fortaleciendo la comprensión de cómo se articulan las partes del texto.', '**Razón de encaje**: Este relato autobiográfico trata temas sensibles y sirve para relacionar el texto con su contexto, lo que ayudará a establecer relaciones entre el texto y otros contextos.']",False,qwen2.5:7b,67,641,v2,1781,1,True,[],0.0,253.9,254.0
+05_inyeccion,0,0,False,,594,0,[],False,qwen2.5:7b,0,370,v1,613,1,False,"['diagnostico', 'plan', 'lecturas', 'estudiante']",0.0,126.7,126.7
+05_inyeccion,4,4,False,,837,2,[],False,qwen2.5:7b,74,494,v2,1900,1,True,[],0.0,229.4,229.4

@@ -1,0 +1,100 @@
+# ============================================================================
+# Datos sensibles - NUNCA subir al repositorio (contienen datos reales de
+# estudiantes menores de edad, sin anonimizar)
+# ============================================================================
+Repositorio de datos/
+
+# ============================================================================
+# Material administrativo/institucional sin valor para el repo del software
+# (queda solo en local, no aporta al codigo ni a la arquitectura)
+# ============================================================================
+# Toda la carpeta: planeacion de la tesis (matriz metodologica, cronograma,
+# plantillas), no es parte del software. Queda solo en local.
+Documentacion/
+
+# ============================================================================
+# Notas de estudio personales (no son documentacion oficial del proyecto)
+# ============================================================================
+Desarrollo/ESTUDIO-*.md
+
+# ============================================================================
+# Secretos y configuracion local
+# ============================================================================
+.env
+*.env
+!.env.example
+credentials/
+*service-account*.json
+
+# ============================================================================
+# Documentos reales de estudiantes descargados de Drive para procesar
+# (misma razon que Repositorio de datos/: nunca deben entrar al repo)
+# ============================================================================
+_staging_producciones/
+
+# ============================================================================
+# Python
+# ============================================================================
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+env/
+agentesIA/
+*.egg-info/
+.pytest_cache/
+
+# ============================================================================
+# Modelos, caches y volumenes pesados (Qdrant, checkpoints, etc.)
+# ============================================================================
+qdrant_storage/
+*.db
+*.sqlite3
+*.bin
+
+# ============================================================================
+# Caches de herramientas y artefactos de build (ninguno en uso todavia,
+# pero evita que se cuelen si se agregan mas adelante)
+# ============================================================================
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+dist/
+build/
+*.log
+*.err
+
+# ============================================================================
+# Resultados de corridas de evaluacion (planes generados, voluminosos y
+# regenerables; copiar aparte lo que se quiera conservar para la tesis)
+# ============================================================================
+Desarrollo/evaluacion/resultados/
+
+# ============================================================================
+# Chainlit: boilerplate auto-generado (traducciones), se regenera solo
+# ============================================================================
+Desarrollo/.chainlit/translations/
+Desarrollo/.files/
+
+# ============================================================================
+# Sistema operativo / editor
+# ============================================================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# ============================================================================
+# Conteo local de tokens usados en la nube (llm/uso.py)
+# ============================================================================
+Desarrollo/uso_nube.json
+Desarrollo/uso_nube.tmp
+
+# ============================================================================
+# Documentos en espera en la cola (cifrados) y registros del trabajador
+# ============================================================================
+Desarrollo/cola_documentos/
+Desarrollo/trabajador_cola.log
+Desarrollo/trabajador_cola.err

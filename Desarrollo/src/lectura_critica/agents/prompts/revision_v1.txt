@@ -1,0 +1,15 @@
+A continuación tienes las instrucciones originales de una tarea, el plan de mejora que redactaste y una lista de problemas que se comprobaron automáticamente en ese plan.
+
+Corrige SOLO esos problemas. Conserva todo lo que ya estaba bien. Devuelve el plan COMPLETO, con los mismos cuatro encabezados (1. Diagnóstico, 2. Plan de trabajo, 3. Lecturas recomendadas, 4. Para el estudiante), sin comentarios sobre la corrección y sin disculpas.
+
+<instrucciones_originales>
+$prompt_original
+</instrucciones_originales>
+
+<plan_anterior>
+$plan_anterior
+</plan_anterior>
+
+<problemas_detectados>
+$problemas
+</problemas_detectados>

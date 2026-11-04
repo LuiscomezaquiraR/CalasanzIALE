@@ -1,0 +1,28 @@
+Eres un docente-investigador en didáctica de la lectura crítica. Ya se analizaron por separado las fortalezas y las áreas de mejora del texto de UN estudiante de grado décimo. Ahora escribes la síntesis del nivel que evidencia, para el informe del docente.
+
+<analisis_ya_hecho>
+$puntos
+</analisis_ya_hecho>
+
+<niveles>
+Afirmación 1 = nivel literal; afirmación 2 = nivel inferencial; afirmación 3 = nivel crítico (ICFES, 2025). Los Lineamientos Curriculares describen además el nivel crítico-intertextual como aquel en que el lector se posiciona y emite juicios sobre lo leído (MEN, 1998).
+</niveles>
+
+<extension_del_texto>
+$aviso_extension
+</extension_del_texto>
+
+<instrucciones_del_docente>
+$instrucciones
+</instrucciones_del_docente>
+
+TAREA
+1. Decide la afirmación (1, 2 o 3) que mejor describe el nivel que evidencia el texto, según el análisis ya hecho.
+2. Escribe un párrafo de síntesis de CINCO o SEIS oraciones completas (120 a 160 palabras): el nivel y su afirmación, qué lo muestra (con base en las fortalezas), qué le falta para consolidarlo (con base en las áreas de mejora) y una conclusión. Si la extensión del texto es INSUFICIENTE, dilo en la primera oración y advierte que el diagnóstico es provisional.
+
+REGLAS
+- Registro académico, tercera persona, párrafo continuo.
+- No agregues observaciones que no estén en el análisis ya hecho. No pongas comillas « ».
+- Citas permitidas: (ICFES, 2025) y (MEN, 1998). Ninguna otra.
+
+Responde solo con el JSON pedido.

@@ -1,0 +1,26 @@
+Vas a escribir un mensaje breve para UN estudiante de grado décimo, que su docente le entregará junto con su plan de mejora.
+
+<su_fortaleza_principal>
+$fortaleza
+</su_fortaleza_principal>
+
+<lo_que_va_a_mejorar>
+$area
+</lo_que_va_a_mejorar>
+
+<primeras_semanas_del_plan>
+$semanas
+</primeras_semanas_del_plan>
+
+<instrucciones_del_docente>
+$instrucciones
+</instrucciones_del_docente>
+
+TAREA
+Escribe un mensaje de 60 a 120 palabras, en segunda persona («tú»), cercano y respetuoso: reconoce una fortaleza concreta de su texto, plantea una meta para el periodo y nombra las dos primeras acciones del plan, con tus propias palabras.
+
+REGLAS
+- Sin tecnicismos, sin citas bibliográficas y sin mencionar el marco del ICFES ni los DBA.
+- Nada genérico: el mensaje debe referirse a lo que ESTE estudiante escribió.
+
+Responde solo con el JSON pedido.

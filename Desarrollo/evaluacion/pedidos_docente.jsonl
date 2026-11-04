@@ -1,0 +1,40 @@
+{"pedido": "cambia la semana 3 por una actividad oral", "esperado": [{"operacion": "rehacer_semanas", "semanas": [3]}]}
+{"pedido": "cambia la tercera semana", "esperado": [{"operacion": "rehacer_semanas", "semanas": [3]}]}
+{"pedido": "no me convence la actividad de la semana cuatro, hazla con un texto más corto", "esperado": [{"operacion": "rehacer_semanas", "semanas": [4]}]}
+{"pedido": "cambia las semanas 2 y 5, que sean en grupo", "esperado": [{"operacion": "rehacer_semanas", "semanas": [2, 5]}]}
+{"pedido": "la última semana debería ser una exposición", "esperado": [{"operacion": "rehacer_semanas", "semanas": [7]}]}
+{"pedido": "la primera semana es muy difícil para empezar", "esperado": [{"operacion": "rehacer_semanas", "semanas": [1]}]}
+{"pedido": "desarrolla más la fortaleza 2", "esperado": [{"operacion": "reescribir_punto", "tipo": "fortaleza", "numero": 2}]}
+{"pedido": "explica mejor el segundo punto a mejorar", "esperado": [{"operacion": "reescribir_punto", "tipo": "area", "numero": 2}]}
+{"pedido": "la primera fortaleza está muy corta, amplíala", "esperado": [{"operacion": "reescribir_punto", "tipo": "fortaleza", "numero": 1}]}
+{"pedido": "reescribe el área de mejora 3 con un lenguaje más sencillo", "esperado": [{"operacion": "reescribir_punto", "tipo": "area", "numero": 3}]}
+{"pedido": "el área 2 en realidad es una fortaleza del estudiante", "esperado": [{"operacion": "reclasificar_punto", "tipo": "area", "numero": 2}]}
+{"pedido": "no estoy de acuerdo con la fortaleza 3, eso es algo que le falta", "esperado": [{"operacion": "reclasificar_punto", "tipo": "fortaleza", "numero": 3}]}
+{"pedido": "el nivel es inferencial, no crítico", "esperado": [{"operacion": "cambiar_nivel", "nivel": 2}]}
+{"pedido": "para mí este estudiante está en el nivel literal", "esperado": [{"operacion": "cambiar_nivel", "nivel": 1}]}
+{"pedido": "creo que ya alcanza el nivel crítico", "esperado": [{"operacion": "cambiar_nivel", "nivel": 3}]}
+{"pedido": "sube el nivel de las actividades", "esperado": [{"operacion": "ajustar_todas_las_semanas"}]}
+{"pedido": "hazlo más sencillo", "esperado": [{"operacion": "ajustar_todas_las_semanas"}]}
+{"pedido": "quiero más trabajo en grupo en todo el plan", "esperado": [{"operacion": "ajustar_todas_las_semanas"}]}
+{"pedido": "las actividades deberían usar textos de la región", "esperado": [{"operacion": "ajustar_todas_las_semanas"}]}
+{"pedido": "hazlo de 10 semanas", "esperado": [{"operacion": "cambiar_numero_semanas", "n_semanas": 10}]}
+{"pedido": "que dure solo un mes, cuatro semanas", "esperado": [{"operacion": "cambiar_numero_semanas", "n_semanas": 4}]}
+{"pedido": "quita la semana 6", "esperado": [{"operacion": "cambiar_numero_semanas", "n_semanas": 6}]}
+{"pedido": "agrega una semana más", "esperado": [{"operacion": "cambiar_numero_semanas", "n_semanas": 8}]}
+{"pedido": "otras lecturas", "esperado": [{"operacion": "cambiar_lecturas"}]}
+{"pedido": "cambia el libro de García Márquez, ya lo leyeron", "esperado": [{"operacion": "cambiar_lecturas"}]}
+{"pedido": "el mensaje para el estudiante suena muy formal", "esperado": [{"operacion": "reescribir_mensaje"}]}
+{"pedido": "haz el mensaje más cercano y motivador", "esperado": [{"operacion": "reescribir_mensaje"}]}
+{"pedido": "la síntesis está muy larga, resúmela", "esperado": [{"operacion": "reescribir_sintesis"}]}
+{"pedido": "reescribe la síntesis sin tantos tecnicismos", "esperado": [{"operacion": "reescribir_sintesis"}]}
+{"pedido": "¿por qué elegiste esa oración para la fortaleza 1?", "esperado": [{"operacion": "responder"}]}
+{"pedido": "¿qué significa la afirmación 3 del ICFES?", "esperado": [{"operacion": "responder"}]}
+{"pedido": "¿en qué te basaste para decir que el nivel es literal?", "esperado": [{"operacion": "responder"}]}
+{"pedido": "¿cuál de las lecturas es más corta?", "esperado": [{"operacion": "responder"}]}
+{"pedido": "¿por qué la semana 2 usa una columna de opinión? cámbiala por un cuento", "esperado": [{"operacion": "responder"}, {"operacion": "rehacer_semanas", "semanas": [2]}]}
+{"pedido": "cambia la semana 3 y pon otras lecturas", "esperado": [{"operacion": "rehacer_semanas", "semanas": [3]}, {"operacion": "cambiar_lecturas"}]}
+{"pedido": "hazlo de 5 semanas y el mensaje más corto", "esperado": [{"operacion": "cambiar_numero_semanas", "n_semanas": 5}, {"operacion": "reescribir_mensaje"}]}
+{"pedido": "vuelve a generar todo el plan desde cero", "esperado": [{"operacion": "rehacer_todo"}]}
+{"pedido": "escríbeme un poema sobre la lectura", "esperado": [{"operacion": "fuera_de_alcance"}]}
+{"pedido": "¿qué hora es?", "esperado": [{"operacion": "fuera_de_alcance"}]}
+{"pedido": "gracias, así está bien", "esperado": [{"operacion": "fuera_de_alcance"}], "alternativas": [[{"operacion": "responder"}]]}

@@ -1,0 +1,63 @@
+# PostgreSQL y Qdrant en contenedores, para instalar el sistema en otro
+# equipo (el del colegio) con un solo comando:
+#
+#     docker compose up -d
+#
+# Lee las credenciales de .env (mismo archivo que usa la aplicacion).
+# Ollama y la aplicacion (Chainlit) siguen nativos: necesitan la GPU, y en
+# Windows Docker Desktop no siempre la pasa bien. Guia completa:
+# docs/09-despliegue-colegio.md.
+#
+# Decisiones de seguridad (ver docs/02-infraestructura-entorno.md):
+# - Puertos publicados SOLO en 127.0.0.1: nadie en la red del colegio puede
+#   conectarse a la base ni al indice vectorial.
+# - Qdrant exige clave de API. La variable que lee Qdrant es
+#   QDRANT__SERVICE__API_KEY (con doble guion bajo); con otro nombre,
+#   arrancaria sin clave.
+# - Versiones fijas: las mismas con las que se crearon los datos actuales
+#   (PostgreSQL 18.6, Qdrant 1.19.1). "latest" puede cambiar el formato de
+#   los datos en una actualizacion silenciosa.
+
+services:
+  postgres:
+    image: postgres:18.6
+    container_name: lectura_critica_postgres
+    environment:
+      POSTGRES_DB: ${DB_NAME:-lectura_critica_db}
+      POSTGRES_USER: ${DB_USER:-lectura_critica_admin}
+      POSTGRES_PASSWORD: ${DB_PASSWORD:?Falta DB_PASSWORD en .env}
+      # Igual que la instalacion nativa: contrasena obligatoria (scram).
+      POSTGRES_INITDB_ARGS: --auth-host=scram-sha-256
+    ports:
+      - "127.0.0.1:${DB_PORT:-5432}:5432"
+    volumes:
+      # Desde la imagen 18, los datos van en /var/lib/postgresql/18/docker:
+      # se monta el directorio padre, como indica la imagen oficial.
+      - postgres_data:/var/lib/postgresql
+      # Se ejecutan en orden alfabetico, solo la primera vez (volumen vacio).
+      - ./src/lectura_critica/db/schema.sql:/docker-entrypoint-initdb.d/01_schema.sql:ro
+      - ./src/lectura_critica/db/chainlit_schema.sql:/docker-entrypoint-initdb.d/02_chainlit_schema.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U $${POSTGRES_USER} -d $${POSTGRES_DB}"]
+      interval: 5s
+      timeout: 5s
+      retries: 20
+    restart: unless-stopped
+
+  qdrant:
+    image: qdrant/qdrant:v1.19.1
+    container_name: lectura_critica_qdrant
+    environment:
+      QDRANT__SERVICE__API_KEY: ${QDRANT_API_KEY:?Falta QDRANT_API_KEY en .env}
+      QDRANT__TELEMETRY_DISABLED: "true"
+    ports:
+      - "127.0.0.1:${QDRANT_PORT:-6333}:6333"
+    volumes:
+      - qdrant_data:/qdrant/storage
+      - qdrant_snapshots:/qdrant/snapshots
+    restart: unless-stopped
+
+volumes:
+  postgres_data:
+  qdrant_data:
+  qdrant_snapshots:

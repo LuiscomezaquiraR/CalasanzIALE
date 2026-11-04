@@ -1,0 +1,15 @@
+{"pedido": "la actividad de la quinta semana no me gusta", "esperado": [{"operacion": "rehacer_semanas", "semanas": [5]}]}
+{"pedido": "en la semana 1 y en la 2 usa caricaturas en vez de columnas", "esperado": [{"operacion": "rehacer_semanas", "semanas": [1, 2]}]}
+{"pedido": "amplía lo que dices del tercer aspecto a mejorar", "esperado": [{"operacion": "reescribir_punto", "tipo": "area", "numero": 3}]}
+{"pedido": "la segunda fortaleza no es tal, eso le cuesta", "esperado": [{"operacion": "reclasificar_punto", "tipo": "fortaleza", "numero": 2}]}
+{"pedido": "yo lo veo en nivel crítico", "esperado": [{"operacion": "cambiar_nivel", "nivel": 3}]}
+{"pedido": "las actividades están muy largas para una clase de 50 minutos", "esperado": [{"operacion": "ajustar_todas_las_semanas"}]}
+{"pedido": "reduce el plan a tres semanas", "esperado": [{"operacion": "cambiar_numero_semanas", "n_semanas": 3}]}
+{"pedido": "recomiéndale otros libros", "esperado": [{"operacion": "cambiar_lecturas"}]}
+{"pedido": "el mensaje final tutéalo menos y hazlo más respetuoso", "esperado": [{"operacion": "reescribir_mensaje"}]}
+{"pedido": "¿qué quiere decir que el nivel es literal?", "esperado": [{"operacion": "responder"}]}
+{"pedido": "¿de dónde sacaste lo de Cassany?", "esperado": [{"operacion": "responder"}]}
+{"pedido": "cambia la semana 4 y además desarrolla mejor la fortaleza 1", "esperado": [{"operacion": "rehacer_semanas", "semanas": [4]}, {"operacion": "reescribir_punto", "tipo": "fortaleza", "numero": 1}]}
+{"pedido": "¿por qué escogiste ese libro? cámbialo por uno colombiano", "esperado": [{"operacion": "responder"}, {"operacion": "cambiar_lecturas"}]}
+{"pedido": "rehaz el plan entero, no me sirve", "esperado": [{"operacion": "rehacer_todo"}]}
+{"pedido": "¿me ayudas a calificar un examen?", "esperado": [{"operacion": "fuera_de_alcance"}]}
